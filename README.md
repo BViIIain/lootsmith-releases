@@ -6,7 +6,7 @@
 
 ![Lootsmith loot filter maker: drag items between tiers](docs/filter.png)
 
-<p align="center"><img src="docs/market.png" alt="Lootsmith market: live prices and 7-day trends" width="49%"></p>
+![Lootsmith market: live prices and 7-day trends](docs/market.png)
 
 ---
 
