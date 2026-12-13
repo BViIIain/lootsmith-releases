@@ -15,13 +15,14 @@
 ### 🛡️ Loot filter maker
 - **Rank your loot visually.** Drag items between tiers S, A, B, C, D and Hidden, or click one to move it. Every currency, unique, base type and league item in the game is covered.
 - **Recommended tiers that follow the market.** Each item's tier comes from its live price and a hand-curated tier list, whichever rates it higher, so nothing valuable slips through.
-- **Personal tier.** Pin the items you're hunting. They're never hidden, and they get their own standout look.
-- **In-game item cards.** Hover over any item to see its card, laid out like the game's own tooltip. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
+- **Personal tier.** Pin the items you're hunting. They're never hidden, they get their own standout look, and you can rename the tier to suit you.
+- **In-game item cards.** Hover over any item to see its card and picture, laid out like the game's own tooltip. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
 - **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
 - **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
 - **Custom presets.** Save up to three of your own setups, each starting from any strictness from Soft to Uber+.
 - **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds.
+- **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
 - **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change.
 
 ### 🔍 In-game price check
@@ -32,7 +33,13 @@
 ### 📈 Market
 - Live prices for every currency category and every unique, with item art, 7-day trends and listing counts.
 - Show prices in Exalted, Divine, Chaos or Annulment, applied across the whole app.
-- Click any item to open its page on the PoE2 Wiki or poe2db.
+- Click any item to open its page on the PoE2 Wiki or poe2db, or click a unique to see its cheapest live listings.
+
+### 🎲 Orb of Chance guide
+- Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
+- Built from the game's drop rules and cross-checked with the PoE2 Wiki, poe2db and Maxroll. Boss, vendor and recipe uniques can't be chanced, so they're left out.
+- Search any base or unique, sort by value or A–Z, and hover for the full in-game card.
+- Click a base to choose where white copies go in your loot filter. Its outline shows the tier at a glance.
 
 ### 🧭 Character summary
 - Play time, deaths, levels gained, maps run, average map time and maps per hour.
@@ -43,6 +50,7 @@
 - **Automatic updates.** Lootsmith installs new versions by itself when it starts.
 - **Your settings are always kept.** Tier moves, looks and presets are saved straight to disk and survive updates and restarts.
 - **Follows the league by itself**, with Hardcore, Standard and other leagues available in Settings.
+- **Feedback built in.** Report a problem or suggest an idea from the app. It opens a short form here on GitHub.
 - Display scaling from 80% to 200% for high-resolution screens.
 - Keeps running in the system tray, so price checks work while the window is closed.
 
