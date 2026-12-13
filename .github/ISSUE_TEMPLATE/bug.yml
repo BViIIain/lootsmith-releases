@@ -1,0 +1,51 @@
+name: 🐞 Report a problem
+description: Something in Lootsmith isn't working as it should.
+title: "[Problem] "
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: Thanks for helping make Lootsmith better. A few details make problems much quicker to fix.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, and what went wrong?
+      placeholder: e.g. I pressed Ctrl+D on a ring and the price check panel didn't open.
+    validations:
+      required: true
+  - type: textarea
+    id: expected
+    attributes:
+      label: What did you expect to happen?
+    validations:
+      required: false
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of Lootsmith?
+      options:
+        - Loot filter
+        - In-game price check
+        - Market
+        - Orb of Chance guide
+        - Character summary
+        - Settings or updates
+        - Something else
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Lootsmith version
+      description: Filled in for you when you use the Feedback button. Otherwise see Settings → Updates.
+      placeholder: e.g. 1.9.45
+    validations:
+      required: false
+  - type: textarea
+    id: screenshots
+    attributes:
+      label: Screenshots
+      description: Optional. Drag images here if they help show the problem.
+    validations:
+      required: false
