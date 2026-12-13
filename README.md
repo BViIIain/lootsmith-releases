@@ -48,13 +48,28 @@
 3. In game, play in **Windowed Fullscreen** so the price check panel can appear over the game.
 4. In Lootsmith, press **Save to Path of Exile 2**. Then, in game, go to **Options → Game → Item Filter** and pick the Lootsmith filter.
 
-No account, login or API key is needed. Your settings and data stay on your PC.
+## 🔒 Privacy & safety
+| | |
+|---|---|
+| **Game-safe** | Lootsmith never reads or modifies the game's memory or files. It works the same way as other popular trade tools. |
+| **Clipboard-friendly** | A price check copies the hovered item's text, exactly like pressing Ctrl+C in game, then restores whatever was on your clipboard. |
+| **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
+| **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
 
-## Safety
-Lootsmith never reads or changes the game's memory or files. The price check copies the hovered item's text the same way pressing Ctrl+C in game does, then restores your clipboard. Prices come from public sources, including Grinding Gear Games' official Currency Exchange data and trade site.
-
-## Support
-Lootsmith is free. If it saves you time or currency, you can support its development on [**Ko-fi**](https://ko-fi.com/bvillain).
+## 💛 Support Lootsmith
+<div align="center">
+<table>
+<tr>
+<td align="center">
+<br>
+<b>Lootsmith is free and always will be.</b><br>
+If it has saved you time or currency, a coffee helps keep it updated every league.<br><br>
+<a href="https://ko-fi.com/bvillain"><img src="https://ko-fi.com/img/githubbutton_sm.svg" alt="Support Lootsmith on Ko-fi" height="36"></a>
+<br><br>
+</td>
+</tr>
+</table>
+</div>
 
 ---
 
