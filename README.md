@@ -16,6 +16,8 @@
 - **Rank your loot visually.** Drag items between tiers S, A, B, C, D and Hidden, or click one to move it. Every currency, unique, base type and league item in the game is covered.
 - **Recommended tiers that follow the market.** Each item's tier comes from its live price and a hand-curated tier list, whichever rates it higher, so nothing valuable slips through.
 - **Personal tier.** Pin the items you're hunting. They're never hidden, and they get their own standout look.
+- **In-game item cards.** Hover over any item to see its card, laid out like the game's own tooltip. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
+- **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
 - **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
 - **Custom presets.** Save up to three of your own setups, each starting from any strictness from Soft to Uber+.
