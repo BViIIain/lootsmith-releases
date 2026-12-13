@@ -1,13 +1,61 @@
 # Lootsmith
 
-A Path of Exile 2 companion for Windows: a loot filter maker that follows live prices, a market with price trends, an in-game price check (hover an item and press your key), and a summary of your play time, maps and deaths from the game's own log.
+**A Path of Exile 2 companion for Windows.** Build a loot filter that keeps up with the market, check any item's price without leaving the game, follow currency and unique prices, and see how you really spend your play time. All in one app.
+
+[**⬇ Download the latest version**](../../releases/latest) &nbsp;·&nbsp; [**☕ Buy me a coffee**](https://ko-fi.com/bvillain)
+
+---
+
+## Features
+
+### 🛡️ Loot filter maker
+- **Rank your loot visually.** Drag items between tiers S, A, B, C, D and Hidden, or click one to move it. Every currency, unique, base type and league item in the game is covered.
+- **Recommended tiers that follow the market.** Each item's tier comes from its live price and a hand-curated tier list, whichever rates it higher, so nothing valuable slips through.
+- **Personal tier.** Pin the items you're hunting. They're never hidden, and they get their own standout look.
+- **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
+- **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
+- **Custom presets.** Save up to three of your own setups, each starting from any strictness from Soft to Uber+.
+- **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds.
+- **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change.
+
+### 🔍 In-game price check
+- Hover an item and press **Ctrl+D** (you can change the key). A panel opens beside the game with an instant estimate, the price range, how many are listed and how reliable the estimate is.
+- See every modifier with its prefix/suffix tier and roll quality, plus the item's DPS, armour, evasion, energy shield, crit and attack speed.
+- Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
+
+### 📈 Market
+- Live prices for every currency category and every unique, with item art, 7-day trends and listing counts.
+- Show prices in Exalted, Divine, Chaos or Annulment, applied across the whole app.
+- Click any item to open its page on the PoE2 Wiki or poe2db.
+
+### 🧭 Character summary
+- Play time, deaths, levels gained, maps run, average map time and maps per hour.
+- See where your time goes (acts, maps, hideout, league content), your most-run maps and deadliest zones, and play time per day.
+- Built from the game's own log on your PC. Nothing is sent anywhere.
+
+### ⚙️ Built to stay out of your way
+- **Automatic updates.** Lootsmith installs new versions by itself when it starts.
+- **Your settings are always kept.** Tier moves, looks and presets are saved straight to disk and survive updates and restarts.
+- **Follows the league by itself**, with Hardcore, Standard and other leagues available in Settings.
+- Display scaling from 80% to 200% for high-resolution screens.
+- Keeps running in the system tray, so price checks work while the window is closed.
+
+---
 
 ## Install
-1. Open [Releases](../../releases/latest) and download `Lootsmith-Setup-x.y.z.exe`.
-2. Run it. Windows may say "Windows protected your PC" because the installer isn't code-signed: choose **More info → Run anyway**.
-3. Lootsmith opens. In game, play in **Windowed Fullscreen** for the price check panel.
+1. Open [**Releases**](../../releases/latest) and download `Lootsmith-Setup-x.y.z.exe`.
+2. Run it. Windows may show "Windows protected your PC" because the installer isn't code-signed. Choose **More info → Run anyway**.
+3. In game, play in **Windowed Fullscreen** so the price check panel can appear over the game.
+4. In Lootsmith, press **Save to Path of Exile 2**. Then, in game, go to **Options → Game → Item Filter** and pick the Lootsmith filter.
 
-## Updates
-Lootsmith checks this page for new versions by itself, downloads them in the background and asks before restarting. You can also use Settings → Updates → Check for updates.
+No account, login or API key is needed. Your settings and data stay on your PC.
 
-Lootsmith isn't affiliated with or endorsed by Grinding Gear Games.
+## Safety
+Lootsmith never reads or changes the game's memory or files. The price check copies the hovered item's text the same way pressing Ctrl+C in game does, then restores your clipboard. Prices come from public sources, including Grinding Gear Games' official Currency Exchange data and trade site.
+
+## Support
+Lootsmith is free. If it saves you time or currency, you can support its development on [**Ko-fi**](https://ko-fi.com/bvillain).
+
+---
+
+<sub>Lootsmith is a fan-made tool and is not affiliated with or endorsed by Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.</sub>
