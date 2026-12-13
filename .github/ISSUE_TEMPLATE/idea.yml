@@ -1,0 +1,29 @@
+name: 💡 Suggest an idea
+description: A feature or change you'd like to see in Lootsmith.
+title: "[Idea] "
+labels: ["suggestion"]
+body:
+  - type: markdown
+    attributes:
+      value: Every idea is read. Tell us what would make Lootsmith more useful for you.
+  - type: textarea
+    id: idea
+    attributes:
+      label: What's your idea?
+      placeholder: e.g. Show the price of the item I'm hovering in the loot filter.
+    validations:
+      required: true
+  - type: textarea
+    id: why
+    attributes:
+      label: Why would it help?
+      description: What would it let you do, or what's awkward today?
+    validations:
+      required: false
+  - type: input
+    id: version
+    attributes:
+      label: Lootsmith version
+      description: Filled in for you when you use the Feedback button.
+    validations:
+      required: false
