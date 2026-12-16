@@ -20,20 +20,26 @@
 - **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
 - **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
+- **A filter for each character.** Turn it on in Settings and every character keeps its own strictness, tier moves and Personal items. Lootsmith switches by itself when you log in to another character.
+- **Gear with sockets or quality.** Show socketed gear, or gear above a quality you choose, in its own look over everything else. Handy for farming gear to salvage.
+- **Share codes.** Turn your whole filter into one line of text for Discord, and load a friend's in one click.
 - **Custom presets.** Save up to three of your own setups, each starting from any strictness from Soft to Uber+.
 - **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds.
 - **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
-- **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change.
+- **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change. A reminder tells you to reload it in game.
 
 ### 🔍 In-game price check
 - Hover an item and press **Ctrl+D** (you can change the key). A panel opens beside the game with an instant estimate, the price range, how many are listed and how reliable the estimate is.
 - See every modifier with its prefix/suffix tier and roll quality, plus the item's DPS, armour, evasion, energy shield, crit and attack speed.
+- Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
+- **To sell fast**, a suggested listing price just under the cheapest matching listings.
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
 
 ### 📈 Market
 - Live prices for every currency category and every unique, with item art, 7-day trends and listing counts.
 - Show prices in Exalted, Divine, Chaos or Annulment, applied across the whole app.
 - Click any item to open its page on the PoE2 Wiki or poe2db, or click a unique to see its cheapest live listings.
+- **🔔 Price alerts.** Click the bell next to any price and get a Windows notification when it goes above or below your mark.
 
 ### 🎲 Orb of Chance guide
 - Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
@@ -47,6 +53,7 @@
 - Built from the game's own log on your PC. Nothing is sent anywhere.
 
 ### ⚙️ Built to stay out of your way
+- **Quick setup.** New users pick how much loot they want to see, save, and they're done. A built-in illustrated guide explains every page.
 - **Automatic updates.** Lootsmith installs new versions by itself when it starts.
 - **Your settings are always kept.** Tier moves, looks and presets are saved straight to disk and survive updates and restarts.
 - **Follows the league by itself**, with Hardcore, Standard and other leagues available in Settings.
