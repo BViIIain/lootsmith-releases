@@ -41,11 +41,19 @@
 - Click any item to open its page on the PoE2 Wiki or poe2db, or click a unique to see its cheapest live listings.
 - **🔔 Price alerts.** Click the bell next to any price and get a Windows notification when it goes above or below your mark.
 
-### 🎲 Orb of Chance guide
+### 📖 Guides
+A Guides tab with two guides, both priced with live market prices.
+
+**🎲 Orb of Chance**
 - Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
 - Built from the game's drop rules and cross-checked with the PoE2 Wiki, poe2db and Maxroll. Boss, vendor and recipe uniques can't be chanced, so they're left out.
 - Search any base or unique, sort by value or A–Z, and hover for the full in-game card.
 - Click a base to choose where white copies go in your loot filter. Its outline shows the tier at a glance.
+
+**💜 Anoints**
+- All 959 anoint recipes in the current patch, each with its three liquid emotions in the right order and what they cost together right now.
+- Search by name or by what a notable does, click an emotion to see only the recipes that use it, sort by cost, or show only the anoint-only passives.
+- A short how-to: where the Decanter of Madness is and how to use it.
 
 ### 🧭 Character summary
 - Play time, deaths, levels gained, maps run, average map time and maps per hour.
