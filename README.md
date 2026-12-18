@@ -28,6 +28,7 @@
 - **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds.
 - **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
 - **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change. A reminder tells you to reload it in game.
+- **Patch-proof.** When a game patch renames or removes an item, Lootsmith learns it from the official trade site and leaves the old name out, so a patch never breaks your filter. It refreshes within a minute of the game updating.
 
 ### 🔍 In-game price check
 - Hover an item and press **Ctrl+D** (you can change the key). A panel opens beside the game with an instant estimate, the price range, how many are listed and how reliable the estimate is.
@@ -55,6 +56,7 @@ A Guides tab with two guides, both priced with live market prices.
 - All 959 anoint recipes in the current patch, each with its three liquid emotions in the right order and what they cost together right now.
 - Search by name or by what a notable does, click an emotion to see only the recipes that use it, sort by cost, or show only the anoint-only passives.
 - A short how-to: where the Decanter of Madness is and how to use it.
+- Recipes update by themselves once a day and straight after a game patch.
 
 ### 🧭 Character summary
 - Play time, deaths, levels gained, maps run, average map time and maps per hour.
