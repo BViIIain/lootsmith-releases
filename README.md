@@ -102,6 +102,9 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 | **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
 
+## ✉️ Contact
+Business enquiries, partnerships or anything else: **[hello@lootsmith.app](mailto:hello@lootsmith.app)**. For bugs and ideas, the app's **Feedback** button is quickest.
+
 ## 💛 Support Lootsmith
 <div align="center">
 <table>
