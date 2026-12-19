@@ -16,7 +16,7 @@
 - **Rank your loot visually.** Drag items between tiers S, A, B, C, D and Hidden, or click one to move it. Every currency, unique, base type and league item in the game is covered.
 - **Recommended tiers that follow the market.** Each item's tier comes from its live price and a hand-curated tier list, whichever rates it higher, so nothing valuable slips through.
 - **Personal tier.** Pin the items you're hunting. They're never hidden, they get their own standout look, and you can rename the tier to suit you.
-- **In-game item cards.** Hover over any item to see its card and picture, laid out like the game's own tooltip. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
+- **In-game item cards.** Hover over any item to see its card and picture, laid out like the game's own tooltip. Press **Shift** to pin a card, then hover its underlined keywords (Ignite, Presence, Thorns...) for the game's own explanation. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
 - **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
 - **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
@@ -38,7 +38,7 @@
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
 
 ### 📈 Market
-- Live prices for every currency category and every unique, with item art, 7-day trends and listing counts.
+- Live prices for every currency category and every unique, with item art, 7-day trends and listing counts. Hover a picture for the item's full card.
 - Show prices in Exalted, Divine, Chaos or Annulment, applied across the whole app.
 - Click any item to open its page on the PoE2 Wiki or poe2db, or click a unique to see its cheapest live listings.
 - **🔔 Price alerts.** Click the bell next to any price and get a Windows notification when it goes above or below your mark.
