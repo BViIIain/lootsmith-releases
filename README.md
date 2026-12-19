@@ -44,7 +44,7 @@
 - **🔔 Price alerts.** Click the bell next to any price and get a Windows notification when it goes above or below your mark.
 
 ### 📖 Guides
-A Guides tab with two guides, both priced with live market prices.
+A Guides tab with five guides, all priced with live market prices and kept up to date by themselves.
 
 **🎲 Orb of Chance**
 - Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
@@ -57,6 +57,18 @@ A Guides tab with two guides, both priced with live market prices.
 - Search by name or by what a notable does, click an emotion to see only the recipes that use it, sort by cost, or show only the anoint-only passives.
 - A short how-to: where the Decanter of Madness is and how to use it.
 - Recipes update by themselves once a day and straight after a game patch.
+
+**💎 Socket finder**
+- Every rune, soul core, idol and other augment, with what it does in each kind of gear and what it costs today.
+- Search for the effect you want, like "fire resistance", and pick Armour, Attack weapons or Caster weapons.
+
+**💍 Budget uniques**
+- Every priced unique by what it does. Search for an effect, pick a slot, set the most you want to pay and the level you can use it at.
+- See the cheapest live listings with one click.
+
+**🔨 Crafting**
+- What every crafting orb does, with the omens that change it listed underneath.
+- What each essence adds to each kind of gear, refreshed once a day and after every patch.
 
 ### 🧭 Character summary
 - Play time, deaths, levels gained, maps run, average map time and maps per hour.
