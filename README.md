@@ -2,7 +2,9 @@
 
 **A Path of Exile 2 companion for Windows.** Build a loot filter that keeps up with the market, check any item's price without leaving the game, follow currency and unique prices, and see how you really spend your play time. All in one app.
 
-[**⬇ Download the latest version**](../../releases/latest) &nbsp;·&nbsp; [**☕ Buy me a coffee**](https://ko-fi.com/bvillain)
+[**⬇ Download the latest version**](../../releases/latest) &nbsp;·&nbsp; [**🌐 lootsmith.app**](https://lootsmith.app) &nbsp;·&nbsp; [**☕ Buy me a coffee**](https://ko-fi.com/bvillain)
+
+**No install needed to try it:** build your filter in the browser at [lootsmith.app](https://lootsmith.app/app/). Prices there update every hour. The app adds one-key price checks and saves the filter into the game for you.
 
 ![Lootsmith loot filter maker: drag items between tiers](docs/filter.png)
 
