@@ -37,6 +37,7 @@
 - See every modifier with its prefix/suffix tier and roll quality, plus the item's DPS, armour, evasion, energy shield, crit and attack speed. Selected lines glow, coloured by prefix, suffix or rune, and every tag explains itself on hover.
 - Search by **quality**, **gem level**, **waystone bonuses** and **fractured** modifiers, as well as item level and required level.
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
+- **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that can roll on that item, with prefixes and suffixes kept apart.
 - **Trial keys:** Inscribed Ultimatums and Barya are searched by area level, with a guide to how many trials each area level gives. Click a range to search for keys with that many trials.
 - **To sell fast**, a suggested listing price just under the cheapest matching listings.
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
