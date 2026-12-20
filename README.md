@@ -27,17 +27,20 @@
 - **Share codes.** Turn your whole filter into one line of text for Discord, and load a friend's in one click.
 - **🗡️ Your gear.** Lootsmith reads your class from the game log and picks the weapon and armour types you use. In the campaign your gear shows bigger and other weapon types hide, while rares and gear with sockets or quality always stay. Change the picks with one click, or switch it off.
 - **Game mode.** Softcore, Hardcore or Solo Self-Found. Hardcore uses the Hardcore league's prices; Solo Self-Found keeps crafting currency visible and can hide rare gear your build can't use in maps.
-- **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds.
+- **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds, or **record your own** with your microphone (or add an MP3/WAV). Your sounds stay on your PC.
 - **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
 - **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change. A reminder tells you to reload it in game.
 - **Patch-proof.** When a game patch renames or removes an item, Lootsmith learns it from the official trade site and leaves the old name out, so a patch never breaks your filter. It refreshes within a minute of the game updating.
 
 ### 🔍 In-game price check
 - Hover an item and press **Ctrl+D** (you can change the key). A panel opens beside the game with an instant estimate, the price range, how many are listed and how reliable the estimate is.
-- See every modifier with its prefix/suffix tier and roll quality, plus the item's DPS, armour, evasion, energy shield, crit and attack speed.
+- See every modifier with its prefix/suffix tier and roll quality, plus the item's DPS, armour, evasion, energy shield, crit and attack speed. Selected lines glow, coloured by prefix, suffix or rune, and every tag explains itself on hover.
+- Search by **quality**, **gem level**, **waystone bonuses** and **fractured** modifiers, as well as item level and required level.
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
 - **To sell fast**, a suggested listing price just under the cheapest matching listings.
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
+
+<img src="docs/pricecheck.jpg" alt="Lootsmith in-game price check panel" width="420">
 
 ### 📈 Market
 - Live prices for every currency category and every unique, with item art, 7-day trends and listing counts. Hover a picture for the item's full card.
