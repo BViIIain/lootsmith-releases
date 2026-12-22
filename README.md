@@ -38,6 +38,7 @@
 - Search by **quality**, **gem level**, **waystone bonuses** and **fractured** modifiers, as well as item level and required level.
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
 - **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that can roll on that item, with prefixes and suffixes kept apart.
+- **Can still roll:** see how many prefix and suffix slots an item has free, and every modifier it can still get, with the best tier its item level allows. Hover one for all its tiers.
 - **Trial keys:** Inscribed Ultimatums and Barya are searched by area level, with a guide to how many trials each area level gives. Click a range to search for keys with that many trials.
 - **To sell fast**, a suggested listing price just under the cheapest matching listings.
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
