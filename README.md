@@ -38,12 +38,20 @@
 - Search by **quality**, **gem level**, **waystone bonuses** and **fractured** modifiers, as well as item level and required level.
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
 - **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that can roll on that item, with prefixes and suffixes kept apart.
-- **Can still roll:** see how many prefix and suffix slots an item has free, and every modifier it can still get, with the best tier its item level allows. Hover one for all its tiers.
 - **Trial keys:** Inscribed Ultimatums and Barya are searched by area level, with a guide to how many trials each area level gives. Click a range to search for keys with that many trials.
 - **To sell fast**, a suggested listing price just under the cheapest matching listings.
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
 
 <img src="docs/pricecheck.jpg" alt="Lootsmith in-game price check panel" width="420">
+
+### ⚖️ Gear check and My gear
+- Hover an item and press **Ctrl+G** to see how good it is **for you**. Mark the modifiers you want and the lowest tier you accept, and every item you check gets a verdict from Perfect to Not for you.
+- **My gear:** hover something you're wearing, press **Ctrl+M** and click its box. Every new item is then compared with it: damage, defences, resistances and every other modifier.
+- Each character has their own gear, with a box for every weapon set. The Character page adds up everything written on it.
+- **Can still roll:** see how many prefix and suffix slots an item has free, every modifier it can still get, and the chance that the next random one is the one you want. Hover one for all its tiers.
+- You can change both keys in Settings.
+
+<img src="docs/gearcheck.jpg" alt="Lootsmith gear check panel" width="380"> <img src="docs/mygear.jpg" alt="Lootsmith My gear window" width="380">
 
 ### 📈 Market
 - Live prices for every currency category and every unique, with item art, 7-day trends and listing counts. Hover a picture for the item's full card.
