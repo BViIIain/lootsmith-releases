@@ -1,14 +1,14 @@
 # Lootsmith
 
-**A Path of Exile 2 companion for Windows.** Build a loot filter that keeps up with the market, check any item's price without leaving the game, follow currency and unique prices, and see how you really spend your play time. All in one app.
+**A Path of Exile 2 companion for Windows.** Build a loot filter that keeps up with the market, check any item's price without leaving the game, try a craft before you pay for it, follow currency and unique prices, and see how you really spend your play time. All in one app.
 
 [**⬇ Download the latest version**](../../releases/latest) &nbsp;·&nbsp; [**🌐 lootsmith.app**](https://lootsmith.app) &nbsp;·&nbsp; [**☕ Buy me a coffee**](https://ko-fi.com/bvillain)
 
-**No install needed to try it:** build your filter in the browser at [lootsmith.app](https://lootsmith.app/app/). Prices there update every hour. The app adds one-key price checks and saves the filter into the game for you.
+**No install needed to try it:** build your filter, look up prices and use the crafting simulator in the browser at [lootsmith.app](https://lootsmith.app/app/). Prices there update every hour. The app adds price checks and gear checks in game, and saves the filter into the game for you.
 
-![Lootsmith loot filter maker: drag items between tiers](docs/filter.png)
+![Lootsmith loot filter maker: drag items between tiers](docs/filter.jpg)
 
-![Lootsmith market: live prices and 7-day trends](docs/market.png)
+![Lootsmith market: live prices and 7-day trends](docs/market.jpg)
 
 ---
 
@@ -29,6 +29,7 @@
 - **Game mode.** Softcore, Hardcore or Solo Self-Found. Hardcore uses the Hardcore league's prices; Solo Self-Found keeps crafting currency visible and can hide rare gear your build can't use in maps.
 - **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds, or **record your own** with your microphone (or add an MP3/WAV). Your sounds stay on your PC.
 - **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
+- **Valuable drops always show.** Currency and similar items worth 5 exalted or more are never hidden by strictness. Your own moves still win.
 - **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change. A reminder tells you to reload it in game.
 - **Patch-proof.** When a game patch renames or removes an item, Lootsmith learns it from the official trade site and leaves the old name out, so a patch never breaks your filter. It refreshes within a minute of the game updating.
 
@@ -49,15 +50,26 @@
 - **My gear:** hover something you're wearing, press **Ctrl+M** and click its box. Every new item is then compared with it: damage, defences, resistances and every other modifier.
 - Each character has their own gear, with a box for every weapon set. The Character page adds up everything written on it.
 - **Can still roll:** see how many prefix and suffix slots an item has free, every modifier it can still get, and the chance that the next random one is the one you want. Hover one for all its tiers.
+- **Try crafting this:** open a copy of the item in the crafting simulator with one click.
 - You can change both keys in Settings.
 
 <img src="docs/gearcheck.jpg" alt="Lootsmith gear check panel" width="380"> <img src="docs/mygear.jpg" alt="Lootsmith My gear window" width="380">
 
 ### 📈 Market
-- Live prices for every currency category and every unique, with item art, 7-day trends and listing counts. Hover a picture for the item's full card.
+- Live prices for every currency category and every unique, with item art and 7-day trends. Currency also shows how much was traded in the last 24 hours, with a **~** on prices based on only a few trades. Hover a picture for the item's full card.
 - Show prices in Exalted, Divine, Chaos or Annulment, applied across the whole app.
 - Click any item to open its page on the PoE2 Wiki or poe2db, or click a unique to see its cheapest live listings.
 - **🔔 Price alerts.** Click the bell next to any price and get a Windows notification when it goes above or below your mark.
+
+### ⚒️ Crafting simulator
+Try a craft before you pay for it. Nothing real is spent, and it works in the [browser version](https://lootsmith.app/app/#sim) too.
+- **Guide me** is for anyone new to crafting. Say what you're after and it shows one step at a time: which currency to use, what it does and why. It looks at what you rolled and tells you when to stop.
+- **Craft it yourself** lets you drag any currency onto the item: orbs, essences, alloys, omens, bones, runes and Forgemarks. See the chance of every modifier before you use one, and what the whole craft costs at today's prices.
+- Start from any base, and in the app, any item from the game.
+
+![Guide me, showing the next step of a craft](docs/guide-me.jpg)
+
+![Craft it yourself, with the chance of each modifier](docs/simulator.jpg)
 
 ### 📖 Guides
 A Guides tab with five guides, all priced with live market prices and kept up to date by themselves.
@@ -83,7 +95,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 - See the cheapest live listings with one click.
 
 **🔨 Crafting**
-- What every crafting orb does, with the omens that change it listed underneath.
+- What every crafting orb, bone, Forgemark and flux does, with the omens that change it listed underneath.
 - What each essence adds to each kind of gear, refreshed once a day and after every patch.
 
 ### 🧭 Character summary
