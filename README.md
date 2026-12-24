@@ -134,7 +134,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 | | |
 |---|---|
 | **Game-safe** | Lootsmith never reads or modifies the game's memory or files. It works the same way as other popular trade tools. |
-| **Clipboard-friendly** | A price check copies the hovered item's text, exactly like pressing Ctrl+C in game, then restores whatever was on your clipboard. |
+| **One copy per key press** | A price check copies the hovered item's text, exactly like pressing Ctrl+C in game. One key press copies one item and reads it once. It replaces what you had copied before. |
 | **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
 
