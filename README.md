@@ -19,6 +19,7 @@
 - **Recommended tiers that follow the market.** Each item's tier comes from its live price and a hand-curated tier list, whichever rates it higher, so nothing valuable slips through.
 - **Personal tier.** Pin the items you're hunting. They're never hidden, they get their own standout look, and you can rename the tier to suit you.
 - **In-game item cards.** Hover over any item to see its card and picture, laid out like the game's own tooltip. Press **Shift** to pin a card, then hover its underlined keywords (Ignite, Presence, Thorns...) for the game's own explanation. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
+- **Uniques stand out.** Unique drops have their own colours, so you can tell them from currency at a glance. Change them for each tier.
 - **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
 - **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
@@ -30,6 +31,7 @@
 - **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds, or **record your own** with your microphone (or add an MP3/WAV). Your sounds stay on your PC.
 - **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
 - **Valuable drops always show.** Currency and similar items worth 5 exalted or more are never hidden by strictness. Your own moves still win.
+- **PlayStation and Xbox.** The [browser version](https://lootsmith.app/app/) has a **Use on console** button that takes you through using your filter on a console.
 - **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change. A reminder tells you to reload it in game.
 - **Patch-proof.** When a game patch renames or removes an item, Lootsmith learns it from the official trade site and leaves the old name out, so a patch never breaks your filter. It refreshes within a minute of the game updating.
 
@@ -40,6 +42,10 @@
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
 - **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that can roll on that item, with prefixes and suffixes kept apart.
 - **Trial keys:** Inscribed Ultimatums and Barya are searched by area level, with a guide to how many trials each area level gives. Click a range to search for keys with that many trials.
+- **See the whole item.** Hover a seller to see everything on their item, with free slots and tags for fractured, desecrated and crafted modifiers. Press **Shift** to keep the card as a small window you can move anywhere.
+- **Compare up to three sellers** with your item side by side, sort the list by price, stats, match or newest, and page through up to 50 sellers.
+- **Similar items.** When only a few sellers match, Lootsmith also shows what similar items go for, and tells you if one line is what makes yours valuable. You can switch this off.
+- **Real numbers.** Searches for armour, evasion, energy shield and DPS use the item as it is now, not as if it had 20% quality.
 - **To sell fast**, a suggested listing price just under the cheapest matching listings.
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
 
@@ -65,11 +71,15 @@
 Try a craft before you pay for it. Nothing real is spent, and it works in the [browser version](https://lootsmith.app/app/#sim) too.
 - **Guide me** is for anyone new to crafting. Say what you're after and it shows one step at a time: which currency to use, what it does and why. It looks at what you rolled and tells you when to stop.
 - **Craft it yourself** lets you drag any currency onto the item: orbs, essences, alloys, omens, bones, runes and Forgemarks. See the chance of every modifier before you use one, and what the whole craft costs at today's prices.
+- **What are my chances?** Say which modifiers you want, and Lootsmith tries common ways to craft them thousands of times. See how often each way works, what it costs on average, and whether buying is the better choice.
+- **Save your crafts** and open them again later.
 - Start from any base, and in the app, any item from the game.
 
 ![Guide me, showing the next step of a craft](docs/guide-me.jpg)
 
 ![Craft it yourself, with the chance of each modifier](docs/simulator.jpg)
+
+![What are my chances, comparing ways to craft a ring](docs/chances.jpg)
 
 ### 📖 Guides
 A Guides tab with five guides, all priced with live market prices and kept up to date by themselves.
@@ -81,7 +91,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 - Click a base to choose where white copies go in your loot filter. Its outline shows the tier at a glance.
 
 **💜 Anoints**
-- All 959 anoint recipes in the current patch, each with its three liquid emotions in the right order and what they cost together right now.
+- All 962 anoint recipes in the current patch, each with its three liquid emotions in the right order and what they cost together right now.
 - Search by name or by what a notable does, click an emotion to see only the recipes that use it, sort by cost, or show only the anoint-only passives.
 - A short how-to: where the Decanter of Madness is and how to use it.
 - Recipes update by themselves once a day and straight after a game patch.
