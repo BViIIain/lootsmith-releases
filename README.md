@@ -6,6 +6,8 @@
 
 **No install needed to try it:** build your filter, look up prices and use the crafting simulator in the browser at [lootsmith.app](https://lootsmith.app/app/). Prices there update every hour. The app adds price checks and gear checks in game, and saves the filter into the game for you.
 
+**🌍 In English and Russian (beta).** Choose your language in Settings, or at the top of the website. Found a translation mistake? Write to [hello@lootsmith.app](mailto:hello@lootsmith.app). · **Русская версия пока в бета-тестировании.** Нашли ошибку в переводе? Напишите нам: [hello@lootsmith.app](mailto:hello@lootsmith.app).
+
 ![Lootsmith loot filter maker: drag items between tiers](docs/filter.jpg)
 
 ![Lootsmith market: live prices and 7-day trends](docs/market.jpg)
