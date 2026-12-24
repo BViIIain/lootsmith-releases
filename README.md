@@ -42,6 +42,8 @@
 - See every modifier with its prefix/suffix tier and roll quality, plus the item's DPS, armour, evasion, energy shield, crit and attack speed. Selected lines glow, coloured by prefix, suffix or rune, and every tag explains itself on hover.
 - Search by **quality**, **gem level**, **waystone bonuses** and **fractured** modifiers, as well as item level and required level.
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
+- **Compare by rarity:** your item is compared with others of its own rarity, or choose Normal, Magic, Rare or any of them from a menu.
+- **Search by empty slots:** find items with the same free prefix or suffix slots as yours, handy for pricing an item someone would craft on.
 - **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that can roll on that item, with prefixes and suffixes kept apart.
 - **Trial keys:** Inscribed Ultimatums and Barya are searched by area level, with a guide to how many trials each area level gives. Click a range to search for keys with that many trials.
 - **See the whole item.** Hover a seller to see everything on their item, with free slots and tags for fractured, desecrated and crafted modifiers. Press **Shift** to keep the card as a small window you can move anywhere.
@@ -57,6 +59,7 @@
 - Hover an item and press **Ctrl+G** to see how good it is **for you**. Mark the modifiers you want and the lowest tier you accept, and every item you check gets a verdict from Perfect to Not for you.
 - **My gear:** hover something you're wearing, press **Ctrl+M** and click its box. Every new item is then compared with it: damage, defences, resistances and every other modifier.
 - Each character has their own gear, with a box for every weapon set. The Character page adds up everything written on it.
+- **Craft guide:** what to do with the item next. The best step comes first, then your other options, each with the chance that it adds a modifier you want and a list of everything it can add. White bases also show the uniques an Orb of Chance can make.
 - **Can still roll:** see how many prefix and suffix slots an item has free, every modifier it can still get, and the chance that the next random one is the one you want. Hover one for all its tiers.
 - **Try crafting this:** open a copy of the item in the crafting simulator with one click.
 - You can change both keys in Settings.
