@@ -28,7 +28,7 @@
 - **Share codes.** Turn your whole filter into one line of text for Discord, and load a friend's in one click.
 - **🗡️ Your gear.** Lootsmith reads your class from the game log and picks the weapon and armour types you use. In the campaign your gear shows bigger and other weapon types hide, while rares and gear with sockets or quality always stay. Change the picks with one click, or switch it off.
 - **Game mode.** Softcore, Hardcore or Solo Self-Found. Hardcore uses the Hardcore league's prices; Solo Self-Found keeps crafting currency visible and can hide rare gear your build can't use in maps.
-- **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using the game's own sounds, or **record your own** with your microphone (or add an MP3/WAV). Your sounds stay on your PC.
+- **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using one of Lootsmith's 24 sounds, the game's own, or **record your own** with your microphone (or add an MP3/WAV). Your sounds stay on your PC.
 - **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
 - **Valuable drops always show.** Currency and similar items worth 5 exalted or more are never hidden by strictness. Your own moves still win.
 - **PlayStation and Xbox.** The [browser version](https://lootsmith.app/app/) has a **Use on console** button that takes you through using your filter on a console.
@@ -115,7 +115,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 
 ### ⚙️ Built to stay out of your way
 - **Quick setup.** New users pick how much loot they want to see, save, and they're done. A built-in illustrated guide explains every page.
-- **Automatic updates.** Lootsmith installs new versions by itself when it starts.
+- **Automatic updates, if you want them.** Lootsmith installs new versions by itself when it starts. Turn that off in Settings and it only tells you: nothing downloads until you press Update now.
 - **Your settings are always kept.** Tier moves, looks and presets are saved straight to disk and survive updates and restarts.
 - **Follows the league by itself**, with Hardcore, Standard and other leagues available in Settings.
 - **Feedback built in.** Report a problem or suggest an idea from the app. It opens a short form here on GitHub.
@@ -134,7 +134,8 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 | | |
 |---|---|
 | **Game-safe** | Lootsmith never touches the game's memory and never changes the game's own files. It saves your filter, and any sounds it uses, in the folder the game provides for filters. |
-| **What it reads** | The game's log file (`Client.txt`), for your level, class, zones and play time. The game's sound file, only when you preview one of its own alert sounds. The item under your mouse, only when you press a Lootsmith key. |
+| **What it reads** | The game's log file (`Client.txt`), for your level, class, zones and play time. The date on some game files, to notice a game update, without opening them. The item under your mouse, only when you press a Lootsmith key. |
+| **Not signed yet** | The installer has no digital signature, so Windows may warn you when you run it. |
 | **One copy per key press** | A price check copies the hovered item's text, exactly like pressing Ctrl+C in game. One key press copies one item and reads it once. It replaces what you had copied before. |
 | **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
