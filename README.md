@@ -135,6 +135,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 |---|---|
 | **Game-safe** | Lootsmith never touches the game's memory and never changes the game's own files. It saves your filter, and any sounds it uses, in the folder the game provides for filters. |
 | **What it reads** | The game's log file (`Client.txt`), for your level, class, zones and play time. The date on some game files, to notice a game update, without opening them. The item under your mouse, only when you press a Lootsmith key. |
+| **Open source** | Anyone can check the code: [github.com/BViIIain/lootsmith](https://github.com/BViIIain/lootsmith), under the GPL-3.0 licence. |
 | **Not signed yet** | The installer has no digital signature, so Windows may warn you when you run it. |
 | **One copy per key press** | A price check copies the hovered item's text, exactly like pressing Ctrl+C in game. One key press copies one item and reads it once. It replaces what you had copied before. |
 | **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
