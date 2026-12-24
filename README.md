@@ -133,7 +133,8 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 ## 🔒 Privacy & safety
 | | |
 |---|---|
-| **Game-safe** | Lootsmith never reads or modifies the game's memory or files. It works the same way as other popular trade tools. |
+| **Game-safe** | Lootsmith never touches the game's memory and never changes the game's own files. It saves your filter, and any sounds it uses, in the folder the game provides for filters. |
+| **What it reads** | The game's log file (`Client.txt`), for your level, class, zones and play time. The game's sound file, only when you preview one of its own alert sounds. The item under your mouse, only when you press a Lootsmith key. |
 | **One copy per key press** | A price check copies the hovered item's text, exactly like pressing Ctrl+C in game. One key press copies one item and reads it once. It replaces what you had copied before. |
 | **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
