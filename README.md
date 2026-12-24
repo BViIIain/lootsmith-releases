@@ -29,7 +29,7 @@
 - **🗡️ Your gear.** Lootsmith reads your class from the game log and picks the weapon and armour types you use. In the campaign your gear shows bigger and other weapon types hide, while rares and gear with sockets or quality always stay. Change the picks with one click, or switch it off.
 - **Game mode.** Softcore, Hardcore or Solo Self-Found. Hardcore uses the Hardcore league's prices; Solo Self-Found keeps crafting currency visible and can hide rare gear your build can't use in maps.
 - **Looks & sounds.** Set the colours, size, light beam, minimap icon and alert sound for every tier, using one of Lootsmith's 24 sounds, the game's own, or **record your own** with your microphone (or add an MP3/WAV). Your sounds stay on your PC.
-- **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more. Only uniques that can really be chanced count.
+- **Smart chancing bases.** White bases rise automatically when a unique they can become sells for 20 divine or more, with at least 5 listed. Only uniques that can really be chanced count.
 - **Valuable drops always show.** Currency and similar items worth 5 exalted or more are never hidden by strictness. Your own moves still win.
 - **PlayStation and Xbox.** The [browser version](https://lootsmith.app/app/) has a **Use on console** button that takes you through using your filter on a console.
 - **One-click save.** The filter is written straight to your Path of Exile 2 folder and can re-save itself whenever prices change. A reminder tells you to reload it in game.
@@ -91,7 +91,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 - Click a base to choose where white copies go in your loot filter. Its outline shows the tier at a glance.
 
 **💜 Anoints**
-- All 962 anoint recipes in the current patch, each with its three liquid emotions in the right order and what they cost together right now.
+- All the anoint recipes in the current patch, each with its three liquid emotions in the right order and what they cost together right now.
 - Search by name or by what a notable does, click an emotion to see only the recipes that use it, sort by cost, or show only the anoint-only passives.
 - A short how-to: where the Decanter of Madness is and how to use it.
 - Recipes update by themselves once a day and straight after a game patch.
@@ -137,7 +137,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 | **What it reads** | The game's log file (`Client.txt`), for your level, class, zones and play time. The date on some game files, to notice a game update, without opening them. The item under your mouse, only when you press a Lootsmith key. |
 | **Open source** | Anyone can check the code: [github.com/BViIIain/lootsmith](https://github.com/BViIIain/lootsmith), under the GPL-3.0 licence. |
 | **Not signed yet** | The installer has no digital signature, so Windows may warn you when you run it. See the [code signing policy](https://lootsmith.app/policy.html#signing) and [privacy policy](https://lootsmith.app/policy.html#privacy). |
-| **One copy per key press** | A price check copies the hovered item's text, exactly like pressing Ctrl+C in game. One key press copies one item and reads it once. It replaces what you had copied before. |
+| **One copy per key press** | A price check copies the hovered item's text, using the game's own copy keys. One key press copies one item and reads it once. What you had copied before is cleared, even if there's no item under the mouse. |
 | **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
 
@@ -161,4 +161,4 @@ If it has saved you time or currency, a coffee helps keep it updated every leagu
 
 ---
 
-<sub>Lootsmith is a fan-made tool and is not affiliated with or endorsed by Grinding Gear Games. Path of Exile is a trademark of Grinding Gear Games.</sub>
+<sub>Lootsmith is a fan-made tool. This product isn't affiliated with or endorsed by Grinding Gear Games in any way. Path of Exile is a trademark of Grinding Gear Games.</sub>
