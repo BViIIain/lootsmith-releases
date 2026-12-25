@@ -2,7 +2,7 @@
 
 **A Path of Exile 2 companion for Windows.** Build a loot filter that keeps up with the market, check any item's price without leaving the game, try a craft before you pay for it, follow currency and unique prices, and see how you really spend your play time. All in one app.
 
-[**⬇ Download the latest version**](../../releases/latest) &nbsp;·&nbsp; [**🌐 lootsmith.app**](https://lootsmith.app) &nbsp;·&nbsp; [**☕ Buy me a coffee**](https://ko-fi.com/bvillain)
+[**⬇ Download the latest version**](../../releases/latest) &nbsp;·&nbsp; [**🌐 lootsmith.app**](https://lootsmith.app) &nbsp;·&nbsp; [**💬 Discord**](https://discord.gg/6wYuYku87c) &nbsp;·&nbsp; [**☕ Buy me a coffee**](https://ko-fi.com/bvillain)
 
 **No install needed to try it:** build your filter, look up prices and use the crafting simulator in the browser at [lootsmith.app](https://lootsmith.app/app/). Prices there update every hour. The app adds price checks and gear checks in game, and saves the filter into the game for you.
 
@@ -147,7 +147,7 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
 
 ## ✉️ Contact
-Business enquiries, partnerships or anything else: **[hello@lootsmith.app](mailto:hello@lootsmith.app)**. For bugs and ideas, the app's **Feedback** button is quickest.
+Business enquiries, partnerships or anything else: **[hello@lootsmith.app](mailto:hello@lootsmith.app)**. For bugs and ideas, the app's **Feedback** button is quickest. You can also ask in the [Lootsmith Discord](https://discord.gg/6wYuYku87c).
 
 ## 💛 Support Lootsmith
 <div align="center">
