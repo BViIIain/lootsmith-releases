@@ -1,0 +1,31 @@
+name: Post release to Discord
+on:
+  release:
+    types: [published]
+  workflow_dispatch: # posts the latest release by hand
+permissions:
+  contents: read
+jobs:
+  post:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          HOOK: ${{ secrets.DISCORD_WEBHOOK }}
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          TAG: ${{ github.event.release.tag_name }}
+        run: |
+          [ -n "$HOOK" ] || { echo "::error::The DISCORD_WEBHOOK secret is not set"; exit 1; }
+          gh release view $TAG --json name,url,body,publishedAt --jq '{
+            username: "Lootsmith",
+            avatar_url: "https://raw.githubusercontent.com/BViIIain/lootsmith/main/build/icon.png",
+            allowed_mentions: { parse: [] },
+            embeds: [{
+              title: (.name + " is out"),
+              url: .url,
+              color: 14912555,
+              description: ((.body | gsub("\r"; "") | sub("^## [^\n]*\n+"; "") | split("\n### Installing")[0])[0:3500] + "\n\n**[Download](" + .url + ")** or let the app update itself."),
+              timestamp: .publishedAt
+            }]
+          }' > post.json
+          curl --fail-with-body -sS -H "Content-Type: application/json" -d @post.json "$HOOK"
