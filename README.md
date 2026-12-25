@@ -21,6 +21,7 @@
 - **Recommended tiers that follow the market.** Each item's tier comes from its live price and a hand-curated tier list, whichever rates it higher, so nothing valuable slips through.
 - **Personal tier.** Pin the items you're hunting. They're never hidden, they get their own standout look, and you can rename the tier to suit you.
 - **In-game item cards.** Hover over any item to see its card and picture, laid out like the game's own tooltip. Press **Shift** to pin a card, then hover its underlined keywords (Ignite, Presence, Thorns...) for the game's own explanation. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
+- **Good rares stand out.** Unidentified gear gets louder the higher its tier, so a tier 5 drop is hard to miss and ordinary yellow items stay small and quiet.
 - **Uniques stand out.** Unique drops have their own colours, so you can tell them from currency at a glance. Change them for each tier.
 - **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
@@ -41,6 +42,8 @@
 - Hover an item and press **Ctrl+D** (you can change the key). A panel opens beside the game with an instant estimate, the price range, how many are listed and how reliable the estimate is.
 - See every modifier with its prefix/suffix tier and roll quality, plus the item's DPS, armour, evasion, energy shield, crit and attack speed. Selected lines glow, coloured by prefix, suffix or rune, and every tag explains itself on hover.
 - Search by **quality**, **gem level**, **waystone bonuses** and **fractured** modifiers, as well as item level and required level.
+- **Waystones:** search any tier, set each bonus up to the most it can roll, and mark modifiers you want (✓) or avoid (⚠). Lootsmith points them out on every waystone.
+- **Items on a build website:** on the site that shows other players' characters, press an item's Copy button, then your price check key.
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
 - **Compare by rarity:** your item is compared with others of its own rarity, or choose Normal, Magic, Rare or any of them from a menu.
 - **Search by empty slots:** find items with the same free prefix or suffix slots as yours, handy for pricing an item someone would craft on.
@@ -139,10 +142,10 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 | | |
 |---|---|
 | **Game-safe** | Lootsmith never touches the game's memory and never changes the game's own files. It saves your filter, and any sounds it uses, in the folder the game provides for filters. |
-| **What it reads** | The game's log file (`Client.txt`), for your level, class, zones and play time. The date on some game files, to notice a game update, without opening them. The item under your mouse, only when you press a Lootsmith key. |
+| **What it reads** | The game's log file (`Client.txt`), for your level, class, zones and play time. The date on some game files, to notice a game update, without opening them. The item under your mouse, or one you copied on a build website, only when you press a Lootsmith key. The title of the window in front, to know when its keys should work. |
 | **Open source** | Anyone can check the code: [github.com/BViIIain/lootsmith](https://github.com/BViIIain/lootsmith), under the GPL-3.0 licence. |
 | **Not signed yet** | The installer has no digital signature, so Windows may warn you when you run it. See the [code signing policy](https://lootsmith.app/policy.html#signing) and [privacy policy](https://lootsmith.app/policy.html#privacy). |
-| **One copy per key press** | A price check copies the hovered item's text, using the game's own copy keys. One key press copies one item and reads it once. What you had copied before is cleared, even if there's no item under the mouse. |
+| **One copy per key press** | A price check copies the hovered item's text, using the game's own copy keys. One key press copies one item and reads it once. What you had copied before is cleared, even if there's no item under the mouse. On a build website no keys are pressed for you: Lootsmith only reads the item you copied there. |
 | **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
 
