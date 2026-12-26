@@ -47,7 +47,8 @@
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
 - **Compare by rarity:** your item is compared with others of its own rarity, or choose Normal, Magic, Rare or any of them from a menu.
 - **Search by empty slots:** find items with the same free prefix or suffix slots as yours, handy for pricing an item someone would craft on.
-- **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that can roll on that item, with prefixes and suffixes kept apart.
+- **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that item can really have, with prefixes and suffixes kept apart. It works on relics and on uniques that vary, too.
+- **Unique jewels:** jewels with random modifiers, like Megalomaniac and Voices, are searched by the line that sets their price.
 - **Trial keys:** Inscribed Ultimatums and Barya are searched by area level, with a guide to how many trials each area level gives. Click a range to search for keys with that many trials.
 - **See the whole item.** Hover a seller to see everything on their item, with free slots and tags for fractured, desecrated and crafted modifiers. Press **Shift** to keep the card as a small window you can move anywhere.
 - **Compare up to three sellers** with your item side by side, sort the list by price, stats, match or newest, and page through up to 50 sellers.
@@ -90,7 +91,7 @@ Try a craft before you pay for it. Nothing real is spent, and it works in the [b
 ![What are my chances, comparing ways to craft a ring](docs/chances.jpg)
 
 ### 📖 Guides
-A Guides tab with five guides, all priced with live market prices and kept up to date by themselves.
+A Guides tab with six guides, all priced with live market prices and kept up to date by themselves.
 
 **🎲 Orb of Chance**
 - Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
@@ -111,6 +112,14 @@ A Guides tab with five guides, all priced with live market prices and kept up to
 **💍 Budget uniques**
 - Every priced unique by what it does. Search for an effect, pick a slot, set the most you want to pay and the level you can use it at.
 - See the cheapest live listings with one click.
+
+**💀 Bosses**
+- Where each boss is, how to reach it, what you need to bring, what it drops and what each drop sells for today.
+- How rare each drop is, from kills counted by players. The guide says when a chance isn't known yet.
+- Hover a drop for its full in-game card, or a pinnacle boss's name to see what it looks like.
+- Search by boss, place or drop. Campaign and map bosses are listed too, with their first-kill rewards.
+
+![Bosses guide, with the keys, drops, chances and prices of each boss](docs/bosses.jpg)
 
 **🔨 Crafting**
 - What every crafting orb, bone, Forgemark and flux does, with the omens that change it listed underneath.
