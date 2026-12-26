@@ -10,6 +10,8 @@
 
 ![Lootsmith loot filter maker: drag items between tiers](docs/filter.jpg)
 
+![An item card pinned open, with the card of its base beside it](docs/cards.jpg)
+
 ![Lootsmith market: live prices and 7-day trends](docs/market.jpg)
 
 ---
@@ -20,13 +22,14 @@
 - **Rank your loot visually.** Drag items between tiers S, A, B, C, D and Hidden, or click one to move it. Every currency, unique, base type and league item in the game is covered.
 - **Recommended tiers that follow the market.** Each item's tier comes from its live price and a hand-curated tier list, whichever rates it higher, so nothing valuable slips through.
 - **Personal tier.** Pin the items you're hunting. They're never hidden, they get their own standout look, and you can rename the tier to suit you.
-- **In-game item cards.** Hover over any item to see its card and picture, laid out like the game's own tooltip. Press **Shift** to pin a card, then hover its underlined keywords (Ignite, Presence, Thorns...) for the game's own explanation. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
+- **In-game item cards.** Hover over any item to see its card and picture, laid out like the game's own tooltip. A unique's base is always at the top. Press **Shift** to pin a card, then hover the base or another unique named on it to open that card beside it, or hover an underlined keyword (Ignite, Presence, Thorns...) for the game's own explanation. Uniques show every modifier and their flavour text, currency shows what it does, and runes, soul cores and idols show their effect in each kind of equipment.
+- **What can this base become?** Hover a white base to see every unique an Orb of Chance can turn it into, with the item level each one needs and what it sells for today.
 - **Good rares stand out.** Unidentified gear gets louder the higher its tier, so a tier 5 drop is hard to miss and ordinary yellow items stay small and quiet.
 - **Uniques stand out.** Unique drops have their own colours, so you can tell them from currency at a glance. Change them for each tier.
 - **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
 - **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
-- **A filter for each character.** Turn it on in Settings and every character keeps its own strictness, tier moves, Personal items, game mode and gear. Lootsmith switches by itself when you log in to another character.
+- **A filter for each character.** Turn it on in Settings and every character keeps its own strictness, tier moves, Personal items, game mode and gear. Lootsmith switches by itself as you play, or pick a character yourself.
 - **Gear with sockets or quality.** Show socketed gear, or gear above a quality you choose, in its own look over everything else. Handy for farming gear to salvage.
 - **Share codes.** Turn your whole filter into one line of text for Discord, and load a friend's in one click.
 - **🗡️ Your gear.** Lootsmith reads your class from the game log and picks the weapon and armour types you use. In the campaign your gear shows bigger and other weapon types hide, while rares and gear with sockets or quality always stay. Change the picks with one click, or switch it off.
@@ -91,7 +94,7 @@ Try a craft before you pay for it. Nothing real is spent, and it works in the [b
 ![What are my chances, comparing ways to craft a ring](docs/chances.jpg)
 
 ### 📖 Guides
-A Guides tab with six guides, all priced with live market prices and kept up to date by themselves.
+A Guides tab with seven guides, all priced with live market prices and kept up to date by themselves.
 
 **🎲 Orb of Chance**
 - Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
@@ -112,6 +115,13 @@ A Guides tab with six guides, all priced with live market prices and kept up to 
 **💍 Budget uniques**
 - Every priced unique by what it does. Search for an effect, pick a slot, set the most you want to pay and the level you can use it at.
 - See the cheapest live listings with one click.
+
+**🗺️ Map content**
+- How to play Breaches, Expeditions, Delirium, Ritual, Abysses, Vaal Beacons and more, step by step, and what each one gives.
+- The items to look out for, with today's prices.
+- Tablets, corruption and the Atlas explained too.
+
+![Map content guide, showing how to play a Breach and what it gives](docs/maps.jpg)
 
 **💀 Bosses**
 - Where each boss is, how to reach it, what you need to bring, what it drops and what each drop sells for today.
