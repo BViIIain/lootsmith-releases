@@ -29,6 +29,7 @@
 - **One click to the wiki.** Click any item to move it between tiers, or open its PoE2 Wiki or poe2db page.
 - **Find any item in the game.** Search above the tiers and drag any base type into any tier. You can even choose which rarities it shows in, for example only plain white Stellar Amulets.
 - **⚡ Auto strictness.** Strictness changes by itself as you go: Semi-Strict through the campaign, Strict in early maps and Very Strict in high-tier maps. You never need to reload the filter.
+- **More than one filter.** Make, name and switch between filters from the Filter list. Each keeps its own strictness, tier moves, game mode and gear, and saves to its own file.
 - **A filter for each character.** Turn it on in Settings and every character keeps its own strictness, tier moves, Personal items, game mode and gear. Lootsmith switches by itself as you play, or pick a character yourself.
 - **Gear with sockets or quality.** Show socketed gear, or gear above a quality you choose, in its own look over everything else. Handy for farming gear to salvage.
 - **Share codes.** Turn your whole filter into one line of text for Discord, and load a friend's in one click.
@@ -136,9 +137,14 @@ A Guides tab with seven guides, all priced with live market prices and kept up t
 - What each essence adds to each kind of gear, refreshed once a day and after every patch.
 
 ### 🧭 Character summary
-- Play time, deaths, levels gained, maps run, average map time and maps per hour.
-- See where your time goes (acts, maps, hideout, league content), your most-run maps and deadliest zones, and play time per day.
+- Play time, deaths, levels gained, maps run, average map time and maps per hour, with your gear near the top.
+- Click an act or the endgame to see every area you've been to: visits, time, levels and deaths. Hover a place's name to see what it looks like, where a picture is available.
+- See where your time goes (acts, maps, hideout, league content) and your play time per day.
+- Have the game on both Steam and the standalone launcher? Pick which one to follow.
+
 - Built from the game's own log on your PC. Nothing is sent anywhere.
+
+![The Character page: play time, maps, deaths and saved gear](docs/character.jpg)
 
 ### ⚙️ Built to stay out of your way
 - **Quick setup.** New users pick how much loot they want to see, save, and they're done. A built-in illustrated guide explains every page.
