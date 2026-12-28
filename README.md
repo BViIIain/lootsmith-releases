@@ -4,7 +4,7 @@
 
 [**⬇ Download the latest version**](../../releases/latest) &nbsp;·&nbsp; [**🌐 lootsmith.app**](https://lootsmith.app) &nbsp;·&nbsp; [**💬 Discord**](https://discord.gg/6wYuYku87c) &nbsp;·&nbsp; [**☕ Buy me a coffee**](https://ko-fi.com/bvillain)
 
-**No install needed to try it:** build your filter, look up prices and use the crafting simulator in the browser at [lootsmith.app](https://lootsmith.app/app/). Prices there update every hour. The app adds price checks and gear checks in game, and saves the filter into the game for you.
+**No install needed to try it:** build your filter, look up prices and use the crafting simulator in the browser at [lootsmith.app](https://lootsmith.app/app/). Prices there update through the day. The app adds price checks and gear checks in game, and saves the filter into the game for you.
 
 **🌍 In English, Russian (beta) and Spanish (beta).** Choose your language in Settings, or at the top of the website. Found a translation mistake? Write to [hello@lootsmith.app](mailto:hello@lootsmith.app). · **Русская версия пока в бета-тестировании.** Нашли ошибку в переводе? Напишите нам: [hello@lootsmith.app](mailto:hello@lootsmith.app). · **La versión en español está en fase beta.** ¿Encontraste un error de traducción? Escríbenos: [hello@lootsmith.app](mailto:hello@lootsmith.app).
 
@@ -48,6 +48,7 @@
 - Search by **quality**, **gem level**, **waystone bonuses** and **fractured** modifiers, as well as item level and required level.
 - **Waystones:** search any tier, set each bonus up to the most it can roll, and mark modifiers you want (✓) or avoid (⚠). Lootsmith points them out on every waystone.
 - **Items on a build website:** on the site that shows other players' characters, press an item's Copy button, then your price check key.
+- **See the limits:** hover a number box to see the most that modifier can be. Where the limit is known, the box stops there.
 - Search by **sockets**: switch the line on to match yours, or ask for more (1 → 2).
 - **Compare by rarity:** your item is compared with others of its own rarity, or choose Normal, Magic, Rare or any of them from a menu.
 - **Search by empty slots:** find items with the same free prefix or suffix slots as yours, handy for pricing an item someone would craft on.
@@ -95,13 +96,18 @@ Try a craft before you pay for it. Nothing real is spent, and it works in the [b
 ![What are my chances, comparing ways to craft a ring](docs/chances.jpg)
 
 ### 📖 Guides
-A Guides tab with seven guides, all priced with live market prices and kept up to date by themselves.
+A Guides tab with eight guides, priced with live market prices and kept up to date by themselves.
 
 **🎲 Orb of Chance**
 - Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
 - Built from the game's drop rules and cross-checked with the PoE2 Wiki, poe2db and Maxroll. Boss, vendor and recipe uniques can't be chanced, so they're left out.
 - Search any base or unique, sort by value or A–Z, and hover for the full in-game card.
 - Click a base to choose where white copies go in your loot filter. Its outline shows the tier at a glance.
+
+**⚪ White bases**
+- Which white items are worth picking up to craft on, the item level each one needs, and why.
+- Check what one sells for with one click.
+- Put one base or all of them in your loot filter, and choose how many sockets and which item level they need to show.
 
 **💜 Anoints**
 - All the anoint recipes in the current patch, each with its three liquid emotions in the right order and what they cost together right now.
