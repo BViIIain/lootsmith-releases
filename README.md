@@ -55,9 +55,11 @@
 - **Swap modifiers:** switch on Swap, click a modifier and search for a different one instead. The list only holds modifiers that item can really have, with prefixes and suffixes kept apart. It works on relics and on uniques that vary, too.
 - **Unique jewels:** jewels with random modifiers, like Megalomaniac and Voices, are searched by the line that sets their price.
 - **Trial keys:** Inscribed Ultimatums and Barya are searched by area level, with a guide to how many trials each area level gives. Click a range to search for keys with that many trials.
-- **See the whole item.** Hover a seller to see everything on their item, with free slots and tags for fractured, desecrated and crafted modifiers. Press **Shift** to keep the card as a small window you can move anywhere.
+- **See the whole item.** Hover a seller to see everything on their item, with free slots and tags for fractured, desecrated and crafted modifiers. The modifiers yours has too light up, with your number in green or red. Press **Shift** to keep the card as a small window you can move anywhere.
 - **Compare up to three sellers** with your item side by side, sort the list by price, stats, match or newest, and page through up to 50 sellers.
-- **Similar items.** When only a few sellers match, Lootsmith also shows what similar items go for, and tells you if one line is what makes yours valuable. You can switch this off.
+- **One press, one search.** Change as much as you like: Lootsmith only searches again when you press Search.
+- **Similar items.** When only a few sellers match, press Find similar items to see what items that may miss one line go for.
+- **White items** show if they're good for crafting or for an Orb of Chance, with the uniques they can become.
 - **Real numbers.** Searches for armour, evasion, energy shield and DPS use the item as it is now, not as if it had 20% quality.
 - **To sell fast**, a suggested listing price just under the cheapest matching listings.
 - Edit any value, switch lines on or off, search for the same base or the whole item class, and open the search on the official trade site with one click.
@@ -66,14 +68,24 @@
 
 ### ⚖️ Gear check and My gear
 - Hover an item and press **Ctrl+G** to see how good it is **for you**. Mark the modifiers you want and the lowest tier you accept, and every item you check gets a verdict from Perfect to Not for you.
-- **My gear:** hover something you're wearing, press **Ctrl+M** and click its box. Every new item is then compared with it: damage, defences, resistances and every other modifier.
-- Each character has their own gear, with a box for every weapon set. The Character page adds up everything written on it.
-- **Craft guide:** what to do with the item next. The best step comes first, then your other options, each with the chance that it adds a modifier you want and a list of everything it can add. White bases also show the uniques an Orb of Chance can make.
+- **My gear:** hover something you're wearing and press **Ctrl+M**. It goes into its own box by itself. Every new item is then compared with it: damage, defences, resistances and every other modifier.
+- Each character has their own gear, with a box for every weapon set and six for charms. The Character page adds up everything written on it and shows which piece to upgrade first.
+- **Side by side:** keep My gear open beside the gear check, or right-click a piece you wear to check it.
+- **Craft guide:** what to do with the item next. The best step comes first, then your other options, each with the chance that it adds a modifier you want and a list of everything it can add. White bases also show the uniques an Orb of Chance can make. Open a step for pictures, prices and a Copy button.
+- **Finishing touches:** what can still improve a full, Corrupted or unique item, in the right order: Forgemarks, quality, anoints, sockets, the Vaal Orb and more. Steps you can't undo are marked.
 - **Can still roll:** see how many prefix and suffix slots an item has free, every modifier it can still get, and the chance that the next random one is the one you want. Hover one for all its tiers.
 - **Try crafting this:** open a copy of the item in the crafting simulator with one click.
-- You can change both keys in Settings.
+- You can change the keys in Settings.
 
 <img src="docs/gearcheck.jpg" alt="Lootsmith gear check panel" width="380"> <img src="docs/mygear.jpg" alt="Lootsmith My gear window" width="380">
+
+### 🔎 Stash search
+- Mark the modifiers you want or want to avoid, copy the search and paste it into the game's own search box, in your stash or a shop. Items that fit light up. The game has to be in English.
+- Set the lowest numbers you accept, such as item level 82 or 80 life, and save the searches you use often.
+- Hover an item in the game and press **Ctrl+B** to see the modifiers you marked: green for wanted, red for ones to avoid.
+
+### 🎯 Over the game
+- A small Lootsmith symbol opens the gear check, My gear, Stash search and the guides over the game. Drag it where you like, or right-click it to pin or hide it.
 
 ### 📈 Market
 - Live prices for every currency category and every unique, with item art and 7-day trends. Currency also shows how much was traded in the last 24 hours, with a **~** on prices based on only a few trades. Hover a picture for the item's full card.
@@ -96,7 +108,7 @@ Try a craft before you pay for it. Nothing real is spent, and it works in the [b
 ![What are my chances, comparing ways to craft a ring](docs/chances.jpg)
 
 ### 📖 Guides
-A Guides tab with eight guides, priced with live market prices and kept up to date by themselves.
+A Guides tab with nine guides, priced with live market prices and kept up to date by themselves.
 
 **🎲 Orb of Chance**
 - Every white base an Orb of Chance can turn into a unique, with live prices and the most sought-after bases first.
@@ -130,6 +142,10 @@ A Guides tab with eight guides, priced with live market prices and kept up to da
 
 ![Map content guide, showing how to play a Breach and what it gives](docs/maps.jpg)
 
+**🏛️ Temple planner**
+- Plan Atziri's Temple room by room: which tiles light up, which rooms increase each other and what the whole temple gives.
+- The same plan opens over the game, where you can drag a corner to resize it.
+
 **💀 Bosses**
 - Where each boss is, how to reach it, what you need to bring, what it drops and what each drop sells for today.
 - How rare each drop is, from kills counted by players. The guide says when a chance isn't known yet.
@@ -145,6 +161,7 @@ A Guides tab with eight guides, priced with live market prices and kept up to da
 ### 🧭 Character summary
 - Play time, deaths, levels gained, maps run, average map time and maps per hour, with your gear near the top.
 - Click an act or the endgame to see every area you've been to: visits, time, levels and deaths. Hover a place's name to see what it looks like, where a picture is available.
+- **Campaign rewards:** a checklist of the permanent bonuses you only get once, and where each one is.
 - See where your time goes (acts, maps, hideout, league content) and your play time per day.
 - Have the game on both Steam and the standalone launcher? Pick which one to follow.
 
