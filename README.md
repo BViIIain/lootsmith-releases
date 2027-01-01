@@ -194,7 +194,8 @@ A Guides tab with nine guides, priced with live market prices and kept up to dat
 | **Open source** | Anyone can check the code: [github.com/BViIIain/lootsmith](https://github.com/BViIIain/lootsmith), under the GPL-3.0 licence. |
 | **Not signed yet** | The installer has no digital signature, so Windows may warn you when you run it. See the [code signing policy](https://lootsmith.app/policy.html#signing) and [privacy policy](https://lootsmith.app/policy.html#privacy). |
 | **One copy per key press** | A price check copies the hovered item's text, using the game's own copy keys. One key press copies one item and reads it once. What you had copied before is cleared, even if there's no item under the mouse. On a build website no keys are pressed for you: Lootsmith only reads the item you copied there. |
-| **Private by design** | No account, login or API key. Your settings, filters and play history stay on your PC. |
+| **Private by design** | No Lootsmith account and no API key. Your settings, filters and play history stay on your PC. |
+| **Optional login** | Logging in to the trade site allows bigger price checks. It is off unless you choose it, and it is not an official login for apps. Your password is never seen, and the login stays on your PC. |
 | **Trusted sources** | Prices come from public data, including Grinding Gear Games' official Currency Exchange and trade site. |
 
 ## ✉️ Contact
